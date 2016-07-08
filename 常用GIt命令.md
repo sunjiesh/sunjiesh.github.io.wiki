@@ -1,0 +1,1 @@
+git clone git@github.com:sunjiesh/wechat.git
